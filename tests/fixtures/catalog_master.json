@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "message": "ok",
+  "result": {
+    "items": [
+      {
+        "direction_title": "09.04.02 «Программа с бюджетом»",
+        "budget_min": 36,
+        "competitive_group_id": 2372
+      },
+      {
+        "direction_title": "09.04.02 «Без бюджетных мест»",
+        "budget_min": 0,
+        "competitive_group_id": 2374
+      },
+      {
+        "direction_title": "09.04.02 «Программа с бюджетом»",
+        "budget_min": 36,
+        "competitive_group_id": 2372
+      }
+    ]
+  }
+}
